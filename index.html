@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saranya J S | Senior iOS Developer</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121933;
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #1e2952, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1060px; margin: 0 auto; padding: 28px 20px 80px; }
+
+    /* Navigation */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 24px; flex-wrap: wrap; gap: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.2rem; letter-spacing: 0.4px; color: var(--accent); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .nav-links a { color: var(--text); text-decoration: none; font-size: 0.95rem; opacity: 0.88; }
+    .nav-links a:hover { color: var(--accent); opacity: 1; }
+
+    /* Hero */
+    .hero {
+      display: grid; grid-template-columns: 1.4fr 0.6fr; gap: 28px;
+      align-items: center; padding: 40px 0 36px;
+    }
+    .badge {
+      display: inline-block; padding: 6px 12px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.15); color: var(--accent);
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(2.1rem, 4vw, 3.1rem); line-height: 1.15; margin-bottom: 14px; }
+    .hero p { color: #cbd5e1; max-width: 62ch; margin-bottom: 22px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      padding: 11px 18px; border-radius: 10px; text-decoration: none;
+      font-weight: 600; font-size: 0.95rem; border: 1px solid var(--border);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #061024; border: none;
+    }
+    .btn-ghost { color: var(--text); background: rgba(255, 255, 255, 0.05); }
+    .avatar-wrap { display: flex; justify-content: center; }
+    .avatar {
+      width: 220px; height: 220px; border-radius: 28px; object-fit: cover;
+      border: 2px solid rgba(56, 189, 248, 0.5);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Sections */
+    section { margin-top: 52px; }
+    h2 { font-size: 1.55rem; margin-bottom: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+    }
+    .card h3 { font-size: 1.12rem; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 10px; }
+    .card p { color: #cbd5e1; font-size: 0.95rem; }
+    ul { padding-left: 18px; color: #cbd5e1; margin-top: 8px; }
+    li { margin-bottom: 6px; font-size: 0.93rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+    .tag {
+      font-size: 0.78rem; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08); color: #e2e8f0;
+    }
+    .card a {
+      display: inline-block; margin-top: 12px; color: var(--accent);
+      text-decoration: none; font-weight: 600; font-size: 0.9rem;
+    }
+    .card a:hover { text-decoration: underline; }
+    .skill-group h3 { color: var(--accent); font-size: 1rem; margin-bottom: 8px; }
+    .contact-box {
+      display: flex; flex-wrap: wrap; gap: 16px;
+      justify-content: space-between; align-items: center;
+    }
+    footer {
+      margin-top: 48px; text-align: center; color: #94a3b8; font-size: 0.88rem;
+    }
+
+    @media (max-width: 780px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .cta-row, .nav-links { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">Saranya J S</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <span class="badge">Senior iOS Developer • 7+ Years Experience</span>
+        <h1>Saranya J S</h1>
+        <p>
+          iOS Mobile Application Developer specializing in Swift, SwiftUI, UIKit, Combine, and Objective-C.
+          Experienced in modular architectures (MVC, MVVM, VIPER), payment integrations (Apple Pay, PayPal, CCAvenue),
+          CI/CD, and delivering production apps to the App Store.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/saranya-j-s-10352b230" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="mailto:saranya.js111@gmail.com">Email</a>
+        </div>
+      </div>
+      <div class="avatar-wrap">
+        <img class="avatar" src="avatar.jpg" alt="Saranya J S" onerror="this.style.display='none'" />
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>Education & Languages</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Education</h3>
+          <div class="meta">University of Kerala, India</div>
+          <p>Bachelor of Technology in Computer Science &amp; Engineering</p>
+        </div>
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="meta">Communication</div>
+          <p>English, Malayalam, Hindi, Tamil</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Technology Analyst — Infosys Pvt Ltd</h3>
+          <div class="meta">Apr 2023 – Present • India</div>
+          <ul>
+            <li>Led iOS development projects with focus on technical excellence and timely delivery.</li>
+            <li>Evaluated SwiftUI, Combine, and Swift Package Manager to improve performance.</li>
+            <li>Delivered production builds with high App Store compliance and XCTest coverage.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Senior iOS Developer — SRS Global Technologies Pvt Ltd</h3>
+          <div class="meta">Mar 2021 – Mar 2023 • Technopark, India</div>
+          <ul>
+            <li>Translated design plans into modular iOS app frameworks and coordinated tasks.</li>
+            <li>Integrated payment gateways including CCAvenue under Agile Scrum workflows.</li>
+            <li>Reviewed QA standards for junior developers to maintain release quality.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>iOS Developer — Hi-point Connect Pvt Ltd</h3>
+          <div class="meta">Sep 2019 – Feb 2021 • Technopark, India</div>
+          <ul>
+            <li>Verified cross-device compatibility and designed iPhone &amp; iPad UI frameworks.</li>
+            <li>Followed App Store guidelines for smooth retail releases and UX improvements.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>iOS Developer — Azinova Technologies</h3>
+          <div class="meta">Jun 2017 – Aug 2019 • Technopark, India</div>
+          <ul>
+            <li>Built responsive iPhone and iPad interfaces in collaboration with QA teams.</li>
+            <li>Supported App Store submissions and end-user experience enhancements.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects Involved</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>TOUS</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Full catalog of TOUS jewelry, handbags, watches, and accessories.</p>
+          <div class="tags">
+            <span class="tag">REST API</span><span class="tag">Push Notifications</span>
+            <span class="tag">Payment Gateways</span><span class="tag">WebView</span>
+          </div>
+          <a href="https://apps.apple.com/in/app/tous/id1581120277" target="_blank" rel="noopener">App Store Link →</a>
+        </div>
+
+        <div class="card">
+          <h3>CareTap EVV</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Electronic Visit Verification workflows aligned with DHS requirements.</p>
+          <div class="tags">
+            <span class="tag">REST API</span><span class="tag">Push Notifications</span>
+          </div>
+          <a href="https://apps.apple.com/in/app/caretap-evv/id1294555486" target="_blank" rel="noopener">App Store Link →</a>
+        </div>
+
+        <div class="card">
+          <h3>Well Testing</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Patient check-in for COVID testing, lab result updates, and result delivery.</p>
+          <div class="tags">
+            <span class="tag">REST API</span><span class="tag">Video Call</span>
+          </div>
+          <a href="https://apps.apple.com/in/app/well-testing/id1583793892" target="_blank" rel="noopener">App Store Link →</a>
+        </div>
+
+        <div class="card">
+          <h3>HotShot</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Video call application with integrated payment support.</p>
+          <div class="tags">
+            <span class="tag">Video Call</span><span class="tag">Payment Gateway</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>JOBOY</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Home services and repairs booking application.</p>
+          <div class="tags">
+            <span class="tag">REST API</span><span class="tag">Map</span><span class="tag">Payment Gateway</span>
+          </div>
+          <a href="https://apps.apple.com/in/app/joboy-home-services-repairs/id1270174460" target="_blank" rel="noopener">App Store Link →</a>
+        </div>
+
+        <div class="card">
+          <h3>Rashin</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Grocery shopping application with offline persistence and payments.</p>
+          <div class="tags">
+            <span class="tag">Core Data</span><span class="tag">REST API</span>
+            <span class="tag">Push Notifications</span><span class="tag">Payment Gateway</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Oman Auction</h3>
+          <div class="meta">Language: Swift</div>
+          <p>Online bidding application with real-time updates.</p>
+          <div class="tags">
+            <span class="tag">WebSocket</span><span class="tag">Core Data</span>
+            <span class="tag">REST API</span><span class="tag">Push Notifications</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Spectrum (HomeMaids)</h3>
+          <div class="meta">Language: Objective-C</div>
+          <p>Online booking of professional housekeepers for home cleaning in Dubai.</p>
+          <div class="tags">
+            <span class="tag">MapKit</span><span class="tag">Facebook Integration</span>
+            <span class="tag">CCAvenue</span><span class="tag">Push Notification</span>
+          </div>
+          <a href="https://itunes.apple.com/in/app/homemaids/id868052788" target="_blank" rel="noopener">App Store Link →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid-2">
+        <div class="card skill-group">
+          <h3>Languages, Frameworks &amp; Architecture</h3>
+          <div class="tags">
+            <span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">UIKit</span>
+            <span class="tag">Combine</span><span class="tag">Objective-C</span><span class="tag">MVC</span>
+            <span class="tag">MVVM</span><span class="tag">VIPER</span><span class="tag">Dependency Injection</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Databases, APIs &amp; Security</h3>
+          <div class="tags">
+            <span class="tag">Core Data</span><span class="tag">Realm</span><span class="tag">SQLite</span>
+            <span class="tag">RESTful APIs</span><span class="tag">JSON</span><span class="tag">Network Security</span>
+            <span class="tag">Salesforce API</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Payments, Bluetooth &amp; IoT</h3>
+          <div class="tags">
+            <span class="tag">Apple Pay</span><span class="tag">PayPal</span><span class="tag">CCAvenue</span>
+            <span class="tag">BLE Integration</span><span class="tag">IoT Connectivity</span><span class="tag">Real-time Sync</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Tools, Testing &amp; Agile</h3>
+          <div class="tags">
+            <span class="tag">Git</span><span class="tag">SVN</span><span class="tag">Swift Package Manager</span>
+            <span class="tag">CI/CD</span><span class="tag">App Store Connect</span><span class="tag">XCTest</span>
+            <span class="tag">UI Testing</span><span class="tag">Xcode Debugger</span><span class="tag">Agile-SCRUM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card contact-box">
+        <div>
+          <h3>Contact</h3>
+          <p class="meta">Kollam, Kerala • +91 7561859284 • saranya.js111@gmail.com</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:saranya.js111@gmail.com">Send Email</a>
+          <a class="btn btn-ghost" href="tel:+917561859284">Call</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>© Saranya J S — iOS Mobile Application Developer</footer>
+  </div>
+</body>
+</html>
